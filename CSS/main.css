@@ -1,0 +1,223 @@
+@font-face {
+    font-family:inter;
+    src: url(../assets/fonts/inter/inter-variable.ttf);
+}
+/* Start Variables */
+:root {
+    --backgroundcolor: hsl(228, 99%, 58%);
+    --second-backgroundcolor: hsl(228, 100%, 60%);
+    --border: 1px solid rgb(71, 133, 255);
+    --text-color: white;
+}
+/* End Variables */
+/* start global rules */
+* {
+    box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+}
+body {
+    font-family: 'inter' , sans-serif;
+    margin: 0px;
+    background-color: var(--backgroundcolor);
+}
+p,
+h1,
+h3 {
+    color: var(--text-color);
+}
+/* End global rules */
+/* Start nav */
+.container {
+  padding-right: 15px;
+  padding-left: 15px;
+  margin: 10px auto;
+}
+nav {
+    padding: 15px;
+}
+nav .container {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.circle {
+    background-color: var(--text-color);
+    width: 10px;
+    height: 10px;
+    display: inline-block;
+    border-radius: 50%;
+}
+nav .logo p {
+    margin: 0px;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 400;
+}
+nav .icon {
+    width: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    transition: 0.5s;
+}
+nav .icon span {
+    background-color: var(--text-color);
+    width: 15px;
+    height: 2px;
+    margin-bottom: 5px;
+}
+nav .icon:hover .links ul {
+    display: block;
+    z-index: 10;
+    background-color: var(--second-backgroundcolor);
+}
+nav .icon .links ul {
+    list-style: none;
+    margin: 0px;
+    width: 25%;
+    height: 496px;
+    position: fixed;
+    right: 0px;
+    top: 71px;
+    text-align: center;
+    transition: 0.5s;
+    background-color: var(--backgroundcolor);
+    display: none;
+    }
+nav .icon .links ul::before {
+    content: "";
+    border-width: 25px;
+    border-style: solid;
+    border-color: transparent;
+    position: absolute;
+    right: 20px;
+    top: -41px;
+}
+@media(max-width: 768px){
+    nav .icon .links ul {
+    width: 100%;
+    height: 248px;
+    }
+}
+nav .icon .links ul li {
+    margin: 5px;
+}
+nav .icon .links ul li a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.5s;
+}
+nav .icon .links ul li a:hover {
+    text-decoration: underline;
+}
+/* End nav */
+/* Start Main */
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-top: var(--border);
+    border-bottom: var(--border);
+}
+main .right{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+main .right .part{
+    border: var(--border);
+    position: relative;
+    min-width: 190px;
+    min-height: 39vh;
+}
+main .right .part .icon {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 20px;
+}
+main .right .part .num {
+    display: inline-block;
+    color: var(--text-color);
+    font-weight: 400;
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    margin: 0px;
+}
+main .right .part .text {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+}
+main .right .part .text h3 {
+    margin: 0px;
+}
+main .right .part .text p {
+    margin: 2px;
+    font-size: 12px;
+} 
+main .left {
+    border: var(--border);
+    position: relative;
+    min-width: 190px;
+    min-height: 39vh;
+}
+main .left .text {
+    position: absolute;
+    top: 50%;
+    left: 30px;
+    transform: translate(0%, -50%);
+}
+main .left .text h1 {
+    margin: 0px;
+    font-weight: 500;
+    font-size: 40px;
+}
+main .left .text p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.4;
+}
+ @media (max-width: 768px) {
+    main {
+    display: grid;
+    grid-template-columns: 1fr;
+    border-top: var(--border);
+    border-bottom: var(--border);
+}
+main .right{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+}
+/* End Main */
+/* Start Footer */
+footer {
+    display: flex;
+    justify-content: space-between;
+    min-height: 40px;
+}
+footer .copyright {
+    display: inline-block;
+    color: var(--text-color);
+    transform: translate(20px, 50%);
+    font-size: 14px;
+}
+footer .charity {
+    display: inline-block;
+    color: var(--text-color);
+    transform: translate(-20px, 50%);
+    font-size: 14px;
+}
+@media(max-width: 768px) {
+    footer {
+        flex-direction: column;
+    }
+    footer .charity {
+        transform: translate(20px, 50%);
+        margin-bottom: 15px;
+        margin-top: 10px;
+    }
+}
+/* End Footer */
