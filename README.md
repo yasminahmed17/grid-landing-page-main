@@ -4,7 +4,7 @@ A responsive landing page built with semantic HTML5 and CSS Grid for **Bridge Co
 
 ## Screenshot
 
-![Bridge Collective Preview](./assets/images/preview.png)
+![Bridge Collective Preview](./preview.png)
 
 ## Links
 
